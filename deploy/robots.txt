@@ -1,0 +1,29 @@
+User-Agent: *
+Allow: /
+
+User-Agent: Googlebot
+User-Agent: Google-Extended
+User-Agent: Bingbot
+User-Agent: Applebot
+User-Agent: Applebot-Extended
+User-Agent: DuckDuckBot
+User-Agent: DuckAssistBot
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: Claude-User
+User-Agent: Claude-SearchBot
+User-Agent: anthropic-ai
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Amazonbot
+User-Agent: meta-externalagent
+User-Agent: MistralAI-User
+User-Agent: cohere-ai
+User-Agent: YouBot
+User-Agent: CCBot
+Allow: /
+
+Host: https://same-jzorc36shu3-latest.netlify.app
+Sitemap: https://same-jzorc36shu3-latest.netlify.app/sitemap.xml
